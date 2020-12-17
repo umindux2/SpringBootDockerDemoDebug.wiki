@@ -13,7 +13,7 @@ https://www.jetbrains.com/help/idea/run-and-debug-a-spring-boot-application-usin
 
 
 ```
-      sol.   POM 檔增加 REPOSIROY 設定    
+      POM 檔增加 REPOSIROY 設定    
       <pluginRepositories>
         <pluginRepository>
             <id>repository.spring.release</id>
