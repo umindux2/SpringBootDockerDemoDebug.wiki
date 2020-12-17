@@ -23,6 +23,8 @@ https://www.jetbrains.com/help/idea/run-and-debug-a-spring-boot-application-usin
       </pluginRepositories>
 ```
 
+![POM 檔設定](https://github.com/umindux/resource/blob/main/pom2020-12-17_11-41-34.png)
+
 
 
 問題二. remote debug 到 spring boot container 報錯<br />
@@ -48,6 +50,8 @@ https://www.jetbrains.com/help/idea/run-and-debug-a-spring-boot-application-usin
          - "18080:8080"
          - "5005:5005"
 ```
+![docker-compose-debug](https://github.com/umindux/resource/blob/main/2020-12-17_10-28-39.png)
+
 
 問題三. intellij remote debug 介面設定
 
@@ -58,6 +62,12 @@ https://www.jetbrains.com/help/idea/run-and-debug-a-spring-boot-application-usin
      -> custom command: java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=*:5005 -Djava.security.egd=file:/dev/./urandom -jar /project/target/demo-0.0.1-SNAPSHOT.jar 
       
 ```
+
+![run/debug  gui](https://github.com/umindux/resource/blob/main/run_debug_2020-12-17_15-12-42.png)
+
+![configure docker](https://github.com/umindux/resource/blob/main/configu_docker_2020-12-17_15-12-51.png)
+
+
 
 
 
